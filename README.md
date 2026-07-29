@@ -15,18 +15,16 @@
 ---
 ## 🌱 O que já pratiquei no mercado:
 
-• Migração e reestruturação de 16 websites para a plataforma CMS Joomla (Quantico Solutions).
+- Migração e reestruturação de 16 websites para a plataforma CMS Joomla (Quantico Solutions).
+- Manipulação e organização de dados de conteúdo web.
 
-• Manipulação e organização de dados de conteúdo web.
 ---
-
 ## 📚 Próximos passos
 - Criar meus primeiros projetos práticos em Java  
 - Publicar exercícios e desafios de programação aqui no GitHub  
 - Aprender sobre desenvolvimento web e APIs
 
 ---
-
 ## 📫 Como entrar em contato
 📧 **E-mail:** elizaoliveiracosta22@gmail.com 
 👔 **LinkedIn:** [linkedin.com/in/elizaoliveiracosta](https://www.linkedin.com/in/elizaoliveiracosta/)
