@@ -18,18 +18,20 @@
 
 ---
 
+### 🚀 Projetos em Destaque
+
+- **[☕ Sistema de Gestão de Chamados em Java (POO)](https://github.com/elizacosta22/sistema-chamados-java)**  
+  Aplicação em Java aplicando os pilares de Programação Orientada a Objetos (Encapsulamento, Abstração), manipulação de estruturas de dados dinâmicas com `ArrayList` e regras de negócio para alteração de status de tickets.
+
+- **[🎧 Sistema de Gestão de Chamados de TI (SQL)](https://github.com/elizacosta22/sistema-chamados-sql)**  
+  Modelagem de banco de dados relacional e consultas avançadas (`JOIN`, `GROUP BY`, `FOREIGN KEY`) voltadas para gerenciamento, SLA e diagnósticos operacionais de Helpdesk/Service Desk.
+
+---
+
 ### 🌱 Experiência Prática no Mercado
 
 - **Migração e Reestruturação Web (CMS Joomla):** Participação ativa na transferência, validação e organização de dados de **16 websites** (*Quantico Solutions*).
 - **Gestão & Manipulação de Conteúdo:** Estruturação de dados e análise de métricas digitais.
-
----
-
-### 📚 Próximos Passos & Objetivos
-
-- 🎯 Publicar projetos práticos aplicando **Programação Orientada a Objetos (Java)**.
-- 🗄️ Disponibilizar repositório com scripts e consultas em **Banco de Dados SQL**.
-- 🌐 Aprofundar estudos em desenvolvimento de APIs e suporte técnico.
 
 ---
 
@@ -40,4 +42,4 @@
 
 ---
 
-> *"Todo profissional já foi um iniciante — o importante é nunca parar de aprender."*****
+> *"Todo profissional já foi um iniciante — o importante é nunca parar de aprender."*
