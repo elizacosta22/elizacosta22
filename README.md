@@ -13,6 +13,12 @@
 - Boas práticas de código e organização de projetos
 
 ---
+## 🌱 O que já pratiquei no mercado:
+
+• Migração e reestruturação de 16 websites para a plataforma CMS Joomla (Quantico Solutions).
+
+• Manipulação e organização de dados de conteúdo web.
+---
 
 ## 📚 Próximos passos
 - Criar meus primeiros projetos práticos em Java  
@@ -23,8 +29,7 @@
 
 ## 📫 Como entrar em contato
 📧 **E-mail:** elizaoliveiracosta22@gmail.com 
-💼 **LinkedIn:**(https://www.linkedin.com/in/elizaoliveiracosta/)
-
+👔 **LinkedIn:** [linkedin.com/in/elizaoliveiracosta](https://www.linkedin.com/in/elizaoliveiracosta/)
 ---
 
 ✨ _“Todo profissional já foi um iniciante — o importante é nunca parar de aprender.”_
